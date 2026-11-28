@@ -85,6 +85,9 @@ An experimental language-model training framework built from scratch with Python
 ## 🖥️ [DeskOS](https://github.com/okyanus-11/DeskOS)
 A modular Windows desktop environment companion built with Python and PySide6. Includes a dashboard, dock, launcher, workspaces, built-in utilities, and a plugin system.
 
+## 🪨 [PebbleLM](https://github.com/okyanus-11/PebbleLM)
+An offline-first local language-model assistant and experimental machine-learning laboratory. Includes private SQLite memory, document retrieval, local chat, personal LoRA adapters, and a NumPy Transformer training and evaluation pipeline.
+
 ## 🎮 [CYD DOOM](https://github.com/okyanus-11/CYD_DOOM)
 An experimental DOOM adaptation for the ESP32 Cheap Yellow Display. Explores embedded game development, TFT rendering, touchscreen input, and memory optimization.
 
