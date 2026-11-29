@@ -2,6 +2,14 @@
 
 <!-- PROFILE COUNTERS -->
 
+**[github statistics]**
+
+<p align="center">
+  <img src="https://gitshine.com/card/okyanus-11?theme=tokyonight" width="80%" />
+</p>
+
+<br>
+
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=okyanus-11&label=PROFILE+VIEWS&color=1e90ff&style=flat-square" />
   <img src="https://img.shields.io/github/followers/okyanus-11?label=FOLLOWERS&style=flat-square&color=1e90ff" />
@@ -147,13 +155,6 @@ Participating in FIRST LEGO League through robotics, engineering, innovation, an
 
 <br>
 
-**[github statistics]**
-
-<p align="center">
-  <img src="https://gitshine.com/card/okyanus-11?theme=tokyonight" width="80%" />
-</p>
-
-<br>
 
 **[contribution activity]**
 
