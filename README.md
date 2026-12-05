@@ -1,189 +1,89 @@
 # Okyanus
 
-<!-- PROFILE COUNTERS -->
-
-**[github statistics]**
-
 <p align="center">
-  <img src="https://gitshine.com/card/okyanus-11?theme=tokyonight" width="80%" />
+  <img src="https://gitshine.com/card/okyanus-11?theme=tokyonight" width="80%" alt="GitHub statistics card" />
 </p>
 
-<br>
-
-
-**[contribution activity]**
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=okyanus-11&theme=tokyo-night" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=okyanus-11&theme=tokyo-night" width="100%" alt="GitHub contribution activity graph" />
 </p>
-
-<br>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=okyanus-11&label=PROFILE+VIEWS&color=1e90ff&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/okyanus-11?label=FOLLOWERS&style=flat-square&color=1e90ff" />
+  <img src="https://komarev.com/ghpvc/?username=okyanus-11&label=PROFILE+VIEWS&color=1e90ff&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/okyanus-11?label=FOLLOWERS&style=flat-square&color=1e90ff" alt="GitHub followers" />
 </p>
 
-**[about]**
+## About
 
 I'm a student, aspiring engineer, and technology enthusiast interested in understanding how things work — from software engineering and artificial intelligence to electronics, robotics, and embedded systems.
 
-I enjoy building things from scratch, experimenting with unfamiliar technologies, and connecting software with hardware to turn ideas into functional projects.
+I enjoy building projects from the ground up, experimenting with unfamiliar technologies, and connecting software with hardware.
 
-* Interested in software engineering, computer science, artificial intelligence, and computer engineering
-* FIRST LEGO League (FLL) participant — 2026 FIRST Championship Engineering Excellence Award Recipient | Turkey Champion
-* Developing desktop applications, embedded systems, and experimental machine learning projects
-* CS50P student, exploring computer science and problem-solving through Python
-* Exploring Java, C/C++, Rust, JavaScript, and other programming technologies
-* Experimenting with Python on the TI-84 Plus CE-T Python Edition
-* Interested in Linux, open-source software, system architecture, and low-level programming
-* Always experimenting, breaking things, troubleshooting, and learning from the process
+- Interested in software engineering, computer science, AI, and computer engineering
+- FIRST LEGO League participant — 2026 FIRST Championship Engineering Excellence Award Recipient and Turkey Champion
+- Building desktop applications, embedded systems, and experimental machine-learning projects
+- Studying Python through CS50P and exploring Java, C/C++, Rust, and JavaScript
+- Experimenting with Python on the TI-84 Plus CE-T
+- Interested in Linux, open-source software, and low-level programming
 
-<br>
+## Technologies
 
-**[technologies]**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,rust,js,html,css,arduino,bash,linux,sqlite,git,github,vscode" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,rust,js,html,css,arduino,bash,linux,sqlite,git,github,vscode,pytorch" alt="Technologies and tools" />
 </p>
 
-**Programming Languages**
-* Python — Desktop applications, automation, APIs, scripting, and machine learning experiments
-* Java — Object-oriented programming, classes, methods, and application development
-* C/C++ — Embedded programming, microcontrollers, and hardware interaction
-* Rust — Systems programming and command-line application development
-* JavaScript — Web application logic and interactive interfaces
-* HTML/CSS — Web structure, styling, and interface development
+**Languages:** Python, Java, C/C++, Rust, JavaScript, HTML, CSS
 
-**Tools & Technologies**
-* PyTorch — Neural networks and Transformer model experimentation
-* PySide6 and Tkinter — Desktop application development
-* Node.js and Express — Backend and web application development
-* Flask — Lightweight APIs and local network communication
-* SQLite and JSON — Local data storage and configuration
-* Arduino IDE and PlatformIO — Embedded development
-* Git and GitHub — Version control, collaboration, and release workflows
-* Linux, Bash, and Windows development environments
-* REST APIs, external services, and AI integrations
+**Tools and platforms:** PyTorch, PySide6, Tkinter, Node.js, Express, Flask, SQLite, Arduino IDE, PlatformIO, Git, Linux, Bash
 
-<br>
+**Hardware:** ESP32 / Cheap Yellow Display (CYD), GPIO, SPI peripherals, TFT displays, resistive touchscreens, LEGO robotics
 
-**[hardware & engineering]**
+## Featured projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux" />
-</p>
+### [SeekR](https://github.com/okyanus-11/SeekR)
+A keyboard-first Windows launcher with fuzzy search, app and file launching, workflows, a calculator, system tools, and configurable widgets.
 
-I enjoy working with physical hardware and exploring the relationship between electronics, firmware, and software.
+### [DeskOS](https://github.com/okyanus-11/DeskOS)
+A modular desktop companion for Windows and Linux, with a dashboard, dock, launcher, workspaces, utilities, and a plugin system.
 
-* ESP32 microcontrollers, including the ESP32-2432S028 Cheap Yellow Display (CYD)
-* Arduino-based development and embedded C/C++
-* GPIO, sensors, peripherals, and hardware interfaces
-* TFT displays, resistive touchscreens, and SPI communication
-* Wi-Fi connectivity and local network-based applications
-* Hardware-software integration and resource-constrained development
-* LEGO robotics, mechanical design, and engineering problem-solving
-* Single-board computers and microcontroller ecosystems
-* Experimenting with calculator-based Python development
+### [PebbleLM](https://github.com/okyanus-11/PebbleLM)
+An offline-first local assistant and machine-learning laboratory. Includes local chat and retrieval, a NumPy Transformer training pipeline, evaluation tools, and optional LoRA adapter training. The default chat model uses third-party pretrained weights; see the repository's model and attribution notes.
 
-<br>
+### [WeaverTS](https://github.com/okyanus-11/WeaverTS)
+A from-scratch causal Transformer training project with a self-contained BPE tokenizer, configurable 6M–25M parameter presets, CUDA optimizations, and checkpoint-based terminal chat. The included starter corpus is a pipeline smoke test, not enough to train a useful general-purpose model.
 
-**[featured projects]**
+### [DrainSight](https://github.com/okyanus-11/DrainSight)
+An experimental YOLO11 image-classification model for visible storm-drain conditions. Trained on 188 images; real-world accuracy and generalization have not yet been independently measured.
 
-## 🌧️ [DrainSight](https://github.com/okyanus-11/DrainSight)
-An experimental storm-drain image-classification project using a custom-trained YOLO11 model to distinguish open, leaf-clogged, and water-submerged drains.
+### [CYD DOOM](https://github.com/okyanus-11/CYD_DOOM)
+A DOOM adaptation for the ESP32 Cheap Yellow Display, exploring embedded game development, TFT rendering, touchscreen input, and memory constraints. Firmware builds are verified; hardware runtime performance is not yet verified.
 
-## 🚀 [SeekR](https://github.com/okyanus-11/SeekR)
-A powerful Windows productivity launcher built with Python and PySide6. Features fuzzy search, application and file launching, workflows, a calculator, system tools, notes, widgets, and much more.
+### [CYD AI Companion](https://github.com/okyanus-11/CYD_AI_Companion)
+A touchscreen chat assistant for the ESP32 Cheap Yellow Display, using Wi-Fi and the Groq chat-completions API.
 
-## 🧠 [WeaverTS](https://github.com/okyanus-11/WeaverTS)
-An experimental language-model training framework built from scratch with Python and PyTorch. Supports configurable Transformer architectures, CUDA acceleration, and models of up to 25 million parameters.
+### [QuickStats](https://github.com/okyanus-11/QuickStats)
+A Windows desktop dashboard for CPU, memory, storage, network activity, hardware information, and performance history.
 
-## 🖥️ [DeskOS](https://github.com/okyanus-11/DeskOS)
-A modular Windows desktop environment companion built with Python and PySide6. Includes a dashboard, dock, launcher, workspaces, built-in utilities, and a plugin system.
-
-## 🪨 [PebbleLM](https://github.com/okyanus-11/PebbleLM)
-An offline-first local language-model assistant and experimental machine-learning laboratory. Includes private SQLite memory, document retrieval, local chat, personal LoRA adapters, and a NumPy Transformer training and evaluation pipeline.
-
-## 🎮 [CYD DOOM](https://github.com/okyanus-11/CYD_DOOM)
-An experimental DOOM adaptation for the ESP32 Cheap Yellow Display. Explores embedded game development, TFT rendering, touchscreen input, and memory optimization.
-
-## 📊 [QuickStats](https://github.com/okyanus-11/QuickStats)
-A Windows desktop system-monitoring dashboard for CPU, memory, storage, network activity, hardware details, and live performance history.
-
-## 🤖 [CYD AI Companion](https://github.com/okyanus-11/CYD_AI_Companion)
-A touchscreen-based AI assistant built for the ESP32 Cheap Yellow Display. Integrates Wi-Fi connectivity, a chat interface, and the Groq API.
-
-<br>
-
-**[robotics & engineering]**
+## Robotics & engineering
 
 **FIRST LEGO League — THE LORAXIANS**
 
-Participating in FIRST LEGO League through robotics, engineering, innovation, and collaborative problem-solving.
+- 2026 FIRST Championship Engineering Excellence Award Recipient
+- Turkey Champion
+- Robotics, engineering, innovation, and collaborative problem-solving
 
-* 2026 FIRST Championship Engineering Excellence Award Recipient.
-* Turkey Champion.
-* Robot design, programming, and mechanical problem-solving.
-* Innovation Project development and research.
+## Currently exploring
 
-<br>
+- **Machine learning:** neural networks, Transformer architectures, tokenization, training, and evaluation
+- **Software engineering:** application design, testing, packaging, and maintainable architecture
+- **Embedded systems:** firmware, microcontrollers, peripherals, and resource-constrained development
+- **Systems and Linux:** operating systems, terminal workflows, and low-level programming
+- **Robotics:** electronics, mechanical design, and hardware-software integration
 
-**[currently learning]**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,rust,linux,git" />
-</p>
-
-* **Python:** Application development, automation, APIs, and machine learning.
-* **Java:** Object-oriented programming, data structures, and software design.
-* **C/C++:** Embedded development, memory management, and hardware interaction.
-* **Rust:** Systems programming, ownership, and command-line tools.
-* **Linux:** System administration, terminal workflows, and system customization.
-* **Machine Learning:** Neural networks, Transformer architectures, training pipelines, and dataset preparation.
-* **Computer Science:** Algorithms, computational thinking, and software architecture.
-* **Engineering:** Electronics, robotics, embedded systems, and hardware-software integration.
-
-<br>
-
-**[interests]**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,github,arduino,cpp,raspberrypi,pytorch" />
-</p>
-
-* **Software Engineering** — Building practical applications and understanding software architecture.
-* **Artificial Intelligence** — Language models, neural networks, and machine learning.
-* **Embedded Systems** — Microcontrollers, firmware, and resource-constrained devices.
-* **Robotics & Automation** — Combining programming, electronics, and mechanical engineering.
-* **Linux & Open Source** — System internals, customization, and community-driven development.
-* **Computer Hardware** — Processors, memory, electronics, and computer architecture.
-* **Systems Programming** — Exploring how operating systems and low-level software work.
-* **Physics & Engineering** — Understanding the principles behind the technologies we use.
-* **Problem Solving** — Turning curiosity and ideas into working projects.
-
-<br>
-
-
-**[achievements]**
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/okyanus-11?style=flat-square&color=7aa2f7&label=total%20stars" />
-  <img src="https://img.shields.io/github/followers/okyanus-11?style=flat-square&color=7aa2f7&label=followers" />
-</p>
-
-**FIRST LEGO League — 2026**
-* Engineering Excellence Award — FIRST Championship, Houston, USA
-* Turkey Champion
-
-<br>
-
-**[philosophy]**
+## Philosophy
 
 > Build, experiment, break, understand, improve, repeat.
 
-I believe the best way to learn technology is to actually work with it. Most of my projects start with curiosity and a question: *What if I tried this?*
-
-I don't want to limit myself to one field. I want to understand how software, hardware, and engineering fit together — and keep building things that challenge what I know.
+I believe the best way to learn technology is to work with it. Most projects start with curiosity and a question: *What if I tried this?*
 
 I'm here to keep learning, building, and exploring.
